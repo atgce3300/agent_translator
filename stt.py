@@ -230,7 +230,7 @@ def main():
 		
 		
         # ═══ Pass 1: ElevenLabs auto-detect (unbiased) ═══
-        el_key = os.environ.get("ELEVENLABS_API_KEY", "your_deepl_api_key_here")
+        el_key = os.environ.get("ELEVENLABS_API_KEY", "your_elevenlabs_api_key_here")
         if el_key:
             try:
                 text, lang, confidence, data = detect_language_auto_elevenlabs(flac_file, el_key)
