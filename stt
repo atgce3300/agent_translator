@@ -1,0 +1,3 @@
+#!/bin/bash
+PYTHONNOUSERSITE= PYTHONPATH= exec ~/stt-venv/bin/python3 ~/stt.py "$@"
+#exec ~/stt-venv/bin/python3 ~/stt.py "$@"
