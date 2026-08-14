@@ -3,7 +3,7 @@
 
 # Translator Workspace
 
-Translation + speech-to-text toolkit for the OpenClaw agent (DeepL, Google STT, ElevenLabs).
+Translation + speech-to-text toolkit for the agent (DeepL, Google STT, ElevenLabs).
 
 ## Translation Rules
 
