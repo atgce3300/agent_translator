@@ -41,7 +41,6 @@ python3 translate_text.py "Hi" --target de --formality more --context "business 
 # Agent translation (as configured in AGENTS.md)
 python3 translation_agent.py "<input>"
 
-
 **📄 Part 2/3**
 
 Output Layout
@@ -55,7 +54,7 @@ Output Layout
 - `.env` contains real API keys — never commit it (covered by `.gitignore`)
 - Config file `~/.openclaw/openclaw.json` contains a gateway auth token — never paste it in full anywhere
 
-## OpenClaw Config Wiring
+## Config Wiring
 
 Config file: `~/.openclaw/openclaw.json` (back it up before editing: `cp openclaw.json openclaw.json.bak`)
 
